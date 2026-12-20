@@ -8,7 +8,7 @@ A digital commerce platform for a consumer electronics retail chain in Texas: pr
 browsing, ordering, payment and delivery scheduling, built around a relational schema that keeps
 inventory and orders consistent under concurrent load.
 
-**Live:** https://brightbuy-g13.indiasouthcentral.cloudapp.azure.com
+
 
 **Stack:** MySQL 8 · Node.js + Express · React (Vite) · Docker · GitHub Actions → Azure
 
